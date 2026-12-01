@@ -1,6 +1,6 @@
 [![make.fun · u-shino-pitch-a-game-in-one-line-a0014c57](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 [![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/Drssptra/u-shino-pitch-a-game-in-one-line-a0014c57-entry/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
-[![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/Drssptra/u-shino-pitch-a-game-in-one-line-a0014c57-entry/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
+[![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/Drssptra/u-shino-pitch-a-game-in-one-line-a0014c57-entry/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 
 # Pitch a Game in One Line — "Secondhand Sun"
 
@@ -8,9 +8,9 @@ Entry for make.fun's [Pitch a Game in One Line](https://make.fun/bounty/u-shino-
 
 `main.ts` writes one original one-line game pitch to `/output/entry.txt`:
 
-> In 'Secondhand Sun,' you play a pawnbroker who buys memories: trade your childhood summer to afford the key that saves your sister.
+> In 'Secondhand Sun,' you run a pawnshop that buys memories — sell your wedding day to afford the key that frees your sister.
 
-The pitch names the game and its hook in a single line: a pawnbroker who buys memories, and the concrete moment of play is choosing which of your own memories to sell to save someone you love.
+The pitch names the game and its hook in a single line: a pawnshop that buys memories, and the concrete moment of play is selling your own wedding day to buy the key that frees your sister.
 
 ## Run it
 
